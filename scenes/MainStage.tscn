@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://midnight_circus_main_stage"]
+
+[node name="MainStage" type="Node2D"]
+

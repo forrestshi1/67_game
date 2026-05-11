@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://midnight_circus_high_wire"]
+
+[node name="HighWire" type="Node2D"]
+
